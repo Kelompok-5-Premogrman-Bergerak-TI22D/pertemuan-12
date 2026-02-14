@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar color="success">
+    <ion-title>Dashboard</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>✅ Berhasil Login!</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Selamat datang, {{ username }}!</strong></p>
+      <p>Ini adalah halaman yang dilindungi oleh JWT Token dan Auth Guard.</p>
+      <p>Halaman ini hanya bisa diakses jika Anda sudah login.</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>🔒 Keamanan Aktif</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>✅ Password terenkripsi dengan Bcrypt</li>
+        <li>✅ JWT Token tersimpan aman di Capacitor Preferences</li>
+        <li>✅ Auth Guard melindungi halaman ini</li>
+        <li>✅ Token berlaku selama 1 jam</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button 
+    expand="block" 
+    color="danger"
+    (click)="logout()">
+    🚪 LOGOUT
+  </ion-button>
+</ion-content>
